@@ -99,8 +99,8 @@ New links will be created, allowing transaction identification.
 # Release Notes
 
 ## Version 1.5.7 Release Notes  
-* 2015   
-* Developed with AIP 7.3.6
+* May 2014   
+* Developed with AIP 7.2.x
 * Delivered to specific customer in India
 
 ## Version 1.6.0 Release Notes  
