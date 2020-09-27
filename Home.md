@@ -25,13 +25,13 @@ This extension provides a set of enrichment tools for JEE application using the 
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE Analysis uses the Stripes Framework for the MVC GUI.    
+When your JEE Analysis uses the Stripes Framework for its MVC GUI.    
 This can be detect when a pom.xml contains the following dependency:  
-`<dependency>`
-`<groupId>net.sourceforge.stripes</groupId>`
-`<artifactId>stripes</artifactId>`
-`<version>1.5.8</version>`
-`</dependency>`
+`<dependency>`  
+  `<groupId>net.sourceforge.stripes</groupId>`  
+  `<artifactId>stripes</artifactId>`  
+  `<version>1.5.8</version>`  
+`</dependency>`  
 
 
 <a name="AIPcompatibility"></a>
